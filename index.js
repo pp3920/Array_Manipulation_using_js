@@ -3,6 +3,8 @@ let itemInput = document.getElementById("itemInput");
 let addItemButton = document.getElementById("addItemButton");
 let removeItemButton = document.getElementById("removeItemButton");
 let cartList = document.getElementById("cart");
+let inputSearch = document.getElementById("inputSearch")
+
 
 addItemButton.addEventListener("click", function () {
     let item = itemInput.value;
@@ -27,6 +29,23 @@ addItemButton.addEventListener("click", function () {
 removeItemButton.addEventListener("click", function () {
     shoppingCart.pop(); // Remove last item from cart array
     renderCart();
+});
+
+/*Write a function called filterItems that takes a search term as a parameter and returns 
+all items in the shoppingList that contain that search term (case-insensitive).
+*/
+
+searchItemButton.addEventListener("click", function () {
+
+    let item = inputSearch.value;
+
+    console.log (item);
+
+    if (item === "") {
+        alert("Please search something");
+        return;
+    }
+
 });
 
 function renderCart() {
